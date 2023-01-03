@@ -1,1 +1,1 @@
-teste pagina de arquitetura
+![Arquitetura de Soluções](https://github.com/arquitetonetjava/Smart-City/blob/main/Images/Smart%20City-Arquitetura%20de%20Solu%C3%A7%C3%B5es.png)
